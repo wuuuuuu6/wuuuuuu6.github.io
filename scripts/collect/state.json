@@ -281,9 +281,13 @@
         {
           "date": "2026-12-09",
           "status": "success"
+        },
+        {
+          "date": "2026-12-10",
+          "status": "success"
         }
       ],
-      "lastRunAt": "2026-12-09T12:00:22.225Z",
+      "lastRunAt": "2026-12-10T14:52:03.235Z",
       "lastStatus": "success"
     },
     "macro_daily": {
@@ -567,9 +571,13 @@
         {
           "date": "2026-12-09",
           "status": "success"
+        },
+        {
+          "date": "2026-12-10",
+          "status": "success"
         }
       ],
-      "lastRunAt": "2026-12-09T12:00:22.225Z",
+      "lastRunAt": "2026-12-10T14:52:03.235Z",
       "lastStatus": "success"
     },
     "policy_daily": {
@@ -853,9 +861,13 @@
         {
           "date": "2026-12-09",
           "status": "success"
+        },
+        {
+          "date": "2026-12-10",
+          "status": "success"
         }
       ],
-      "lastRunAt": "2026-12-09T12:00:22.225Z",
+      "lastRunAt": "2026-12-10T14:52:03.235Z",
       "lastStatus": "success"
     },
     "housing_weekly": {
