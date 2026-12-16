@@ -307,7 +307,7 @@
           "status": "success"
         }
       ],
-      "lastRunAt": "2026-12-15T19:51:41.143Z",
+      "lastRunAt": "2026-12-16T11:56:11.454Z",
       "lastStatus": "success"
     },
     "macro_daily": {
@@ -617,7 +617,7 @@
           "status": "success"
         }
       ],
-      "lastRunAt": "2026-12-15T19:51:41.143Z",
+      "lastRunAt": "2026-12-16T11:56:11.454Z",
       "lastStatus": "success"
     },
     "policy_daily": {
@@ -927,7 +927,7 @@
           "status": "success"
         }
       ],
-      "lastRunAt": "2026-12-15T19:51:41.143Z",
+      "lastRunAt": "2026-12-16T11:56:11.454Z",
       "lastStatus": "success"
     },
     "housing_weekly": {
