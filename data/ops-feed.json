@@ -1,6 +1,95 @@
 {
-  "generated_at": "2026-12-25T07:00:46.700Z",
+  "generated_at": "2026-12-26T06:42:37.047Z",
   "feed": [
+    {
+      "entry_id": "fx_gold-202612261442",
+      "run_id": "run-202612261442",
+      "task_id": "fx_gold",
+      "level": "routine",
+      "status": "partial",
+      "title": "美元兑人民币报 6.6791（金价源暂缺）",
+      "summary": "金价与汇率源均未返回有效数据，请检查数据源或稍后重跑。",
+      "indicators": [
+        {
+          "code": "USD_CNY",
+          "name": "美元兑人民币",
+          "value": 6.6791,
+          "unit": "",
+          "chg_pct": 0,
+          "alert": false
+        }
+      ],
+      "missing": [
+        {
+          "code": "XAU_USD",
+          "reason": "金价源不可达（Yahoo/CoinGecko 均失败）"
+        }
+      ],
+      "created_at": "2026-12-26T06:42:37.047Z",
+      "read": false,
+      "starred": false
+    },
+    {
+      "entry_id": "macro_daily-202612261442",
+      "run_id": "run-202612261442",
+      "task_id": "macro_daily",
+      "level": "routine",
+      "status": "full",
+      "title": "人民币汇率晨报：1 美元 = 6.6791 元",
+      "summary": "数据源：Frankfurter（ECB 参考汇率，2026-12-24 交易日）。人民币汇率中长线观察用，非实时牌价。",
+      "indicators": [
+        {
+          "code": "USD_CNY",
+          "name": "美元兑人民币",
+          "value": 6.6791,
+          "unit": "",
+          "chg_pct": 0,
+          "alert": false
+        },
+        {
+          "code": "HKD_CNY",
+          "name": "港元兑人民币",
+          "value": 0.8522,
+          "unit": "",
+          "chg_pct": 0,
+          "alert": false
+        },
+        {
+          "code": "JPY_CNY",
+          "name": "100 日元兑人民币",
+          "value": 4.12,
+          "unit": "",
+          "chg_pct": 0,
+          "alert": false
+        },
+        {
+          "code": "EUR_CNY",
+          "name": "欧元兑人民币",
+          "value": 7.1434,
+          "unit": "",
+          "chg_pct": 0,
+          "alert": false
+        }
+      ],
+      "missing": [],
+      "created_at": "2026-12-26T06:42:37.047Z",
+      "read": false,
+      "starred": false
+    },
+    {
+      "entry_id": "policy_daily-202612261442",
+      "run_id": "run-202612261442",
+      "task_id": "policy_daily",
+      "level": "routine",
+      "status": "skipped",
+      "title": "政策快讯：数据源待接入（可接 Coze 工作流或政策 RSS）",
+      "summary": "",
+      "indicators": [],
+      "missing": [],
+      "created_at": "2026-12-26T06:42:37.047Z",
+      "read": false,
+      "starred": false
+    },
     {
       "entry_id": "fx_gold-202612251500",
       "run_id": "run-202612251500",
@@ -902,95 +991,6 @@
       "indicators": [],
       "missing": [],
       "created_at": "2026-12-16T11:56:11.454Z",
-      "read": false,
-      "starred": false
-    },
-    {
-      "entry_id": "fx_gold-202612160351",
-      "run_id": "run-202612160351",
-      "task_id": "fx_gold",
-      "level": "routine",
-      "status": "partial",
-      "title": "美元兑人民币报 6.6986（金价源暂缺）",
-      "summary": "金价与汇率源均未返回有效数据，请检查数据源或稍后重跑。",
-      "indicators": [
-        {
-          "code": "USD_CNY",
-          "name": "美元兑人民币",
-          "value": 6.6986,
-          "unit": "",
-          "chg_pct": 0,
-          "alert": false
-        }
-      ],
-      "missing": [
-        {
-          "code": "XAU_USD",
-          "reason": "金价源不可达（Yahoo/CoinGecko 均失败）"
-        }
-      ],
-      "created_at": "2026-12-15T19:51:41.143Z",
-      "read": false,
-      "starred": false
-    },
-    {
-      "entry_id": "macro_daily-202612160351",
-      "run_id": "run-202612160351",
-      "task_id": "macro_daily",
-      "level": "routine",
-      "status": "full",
-      "title": "人民币汇率晨报：1 美元 = 6.6984 元",
-      "summary": "数据源：Frankfurter（ECB 参考汇率，2026-12-15 交易日）。人民币汇率中长线观察用，非实时牌价。",
-      "indicators": [
-        {
-          "code": "USD_CNY",
-          "name": "美元兑人民币",
-          "value": 6.6984,
-          "unit": "",
-          "chg_pct": 0,
-          "alert": false
-        },
-        {
-          "code": "HKD_CNY",
-          "name": "港元兑人民币",
-          "value": 0.8551,
-          "unit": "",
-          "chg_pct": 0,
-          "alert": false
-        },
-        {
-          "code": "JPY_CNY",
-          "name": "100 日元兑人民币",
-          "value": 4.13,
-          "unit": "",
-          "chg_pct": 0,
-          "alert": false
-        },
-        {
-          "code": "EUR_CNY",
-          "name": "欧元兑人民币",
-          "value": 7.1896,
-          "unit": "",
-          "chg_pct": 0,
-          "alert": false
-        }
-      ],
-      "missing": [],
-      "created_at": "2026-12-15T19:51:41.143Z",
-      "read": false,
-      "starred": false
-    },
-    {
-      "entry_id": "policy_daily-202612160351",
-      "run_id": "run-202612160351",
-      "task_id": "policy_daily",
-      "level": "routine",
-      "status": "skipped",
-      "title": "政策快讯：数据源待接入（可接 Coze 工作流或政策 RSS）",
-      "summary": "",
-      "indicators": [],
-      "missing": [],
-      "created_at": "2026-12-15T19:51:41.143Z",
       "read": false,
       "starred": false
     }
